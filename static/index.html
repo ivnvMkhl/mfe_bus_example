@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8" />
+        <title>Хост — пример</title>
+    </head>
+    <body>
+        <header>
+            <h1>Хост (index.html)</h1>
+            <p>Это страница-хост. Ниже встроен iframe.</p>
+            <script type="module" src="./js/index.js"></script>
+        </header>
+
+        <main>
+            <p>
+                <strong>Область хоста</strong> — всё вокруг рамки ниже относится
+                к этому документу.
+            </p>
+
+            <!-- В dev откройте через сервер с корнем static/, иначе подставьте полный URL iframe.html -->
+            <iframe
+                src="iframe.html"
+                title="Встроенное приложение"
+                width="100%"
+                height="280"
+                style="
+                    border: 3px solid #333;
+                    display: block;
+                    box-sizing: border-box;
+                "
+            ></iframe>
+
+            <p>Снова хост: текст под iframe.</p>
+        </main>
+    </body>
+</html>
